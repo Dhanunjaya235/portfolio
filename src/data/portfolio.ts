@@ -4,36 +4,39 @@ import tracker from '../assests/tracker.png'
 import cc from '../assests/cc.png'
 import benefits from '../assests/benefits.png'
 import exam from '../assests/exam.png'
-import sat from '../assests/sat.png'
 
 export const skills: Skill[] = [
   { name: 'TypeScript', level: 95, category: 'Languages' },
   { name: 'JavaScript', level: 95, category: 'Languages' },
-  { name: 'Python', level: 90, category: 'Languages' },
-  { name: 'Java', level: 85, category: 'Languages' },
+  { name: 'HTML5', level: 90, category: 'Languages' },
+  { name: 'CSS3', level: 90, category: 'Languages' },
 
   { name: 'React', level: 95, category: 'Frontend Frameworks' },
+  { name: 'Next.js', level: 90, category: 'Frontend Frameworks' },
   { name: 'Redux', level: 90, category: 'Frontend Frameworks' },
   { name: 'Angular', level: 80, category: 'Frontend Frameworks' },
-  { name: 'Tailwind CSS', level: 90, category: 'Frontend Frameworks' },
 
-  { name: 'Express.js', level: 85, category: 'Backend Frameworks' },
-  { name: 'Flask', level: 85, category: 'Backend Frameworks' },
-  { name: 'Django', level: 85, category: 'Backend Frameworks' },
-  { name: 'FastAPI', level: 80, category: 'Backend Frameworks' },
-  { name: 'Spring Boot', level: 85, category: 'Backend Frameworks' },
+  { name: 'Tailwind CSS', level: 90, category: 'Styling & Design' },
+  { name: 'Material UI', level: 85, category: 'Styling & Design' },
+  { name: 'Styled Components', level: 80, category: 'Styling & Design' },
+  { name: 'Sass/SCSS', level: 85, category: 'Styling & Design' },
+  { name: 'Framer Motion', level: 85, category: 'Styling & Design' },
 
-  { name: 'PostgreSQL', level: 85, category: 'Databases' },
-  { name: 'MongoDB', level: 70, category: 'Databases' },
-  { name: 'Firebase', level: 70, category: 'Databases' },
+  { name: 'Jest', level: 85, category: 'Testing & Tools' },
+  { name: 'React Testing Library', level: 80, category: 'Testing & Tools' },
+  { name: 'Cypress', level: 75, category: 'Testing & Tools' },
+  { name: 'Storybook', level: 80, category: 'Testing & Tools' },
 
-  { name: 'AWS', level: 80, category: 'CI/CD & Cloud' },
-  { name: 'Vercel', level: 70, category: 'CI/CD & Cloud' },
-  { name: 'GitHub Actions', level: 80, category: 'CI/CD & Cloud' },
+  { name: 'Vercel', level: 90, category: 'Deployment & Cloud' },
+  { name: 'AWS Amplify', level: 80, category: 'Deployment & Cloud' },
+  { name: 'GitHub Actions', level: 80, category: 'Deployment & Cloud' },
+  { name: 'Azure CI/CD', level: 80, category: 'Deployment & Cloud' },
 
-  { name: 'Docker', level: 90, category: 'DevOps/Tools' },
-  { name: 'Git', level: 90, category: 'DevOps/Tools' },
-  { name: 'Postman', level: 90, category: 'DevOps/Tools' },
+  { name: 'Git', level: 90, category: 'Development Tools' },
+  { name: 'Figma', level: 85, category: 'Development Tools' },
+  { name: 'Axure', level: 85, category: 'Development Tools' },
+  { name: 'Webpack', level: 80, category: 'Development Tools' },
+  { name: 'Vite', level: 85, category: 'Development Tools' },
 ];
 
 
@@ -80,42 +83,20 @@ export const projects: Project[] = [
   },
   {
     id: '2',
-    title: 'Project Tracker',
+    title: 'ESPO – Organizational Sports Platform',
     description:
-      'Built a backend system using Spring Boot and MyBatis to manage and track project timelines and sprint performance. Secured APIs with authentication and authorization, and optimized data access using advanced SQL with CTEs and joins. Deployed using Azure CI/CD pipelines.',
-    image: tracker,
-    tech: ['Java', 'Spring Boot', 'MyBatis', 'PostgreSQL', 'Azure DevOps'],
+      'Built an engaging internal sports tournament application with animated leaderboards, role-based access control, and intuitive user flows. Used React with Context API for dynamic UIs and integrated Framer Motion for visually appealing player challenges and finale dashboards. Focused on creating smooth animations and responsive design for optimal user experience.',
+    image: espo,
+    tech: ['React', 'Context API', 'Framer Motion', 'Tailwind CSS', 'Responsive Design'],
     github: '',
     live: '',
     featured: true,
   },
   {
     id: '3',
-    title: 'ESPO – Organizational Sports Platform',
-    description:
-      'Built an engaging internal sports tournament application with animated leaderboards, role-based access control, and intuitive user flows. Used React with Context API for dynamic UIs and Spring Boot for backend services. Developed configurable admin tools and integrated Framer Motion for visually appealing player challenges and finale dashboards.',
-    image: espo,
-    tech: ['Full Stack', 'React', 'Context API', 'Framer Motion', 'Spring Boot', 'Spring JPA'],
-    github: '',
-    live: '',
-    featured: true,
-  },
-  {
-    id: '4',
-    title: 'Benefits Portal',
-    description:
-      'Developed a full-stack employee benefits platform with React and Flask. Engineered secure RESTful APIs with SQLAlchemy and Flask-Migrate for seamless data handling and schema versioning. Built features like Excel report generation and dynamic file storage systems. On the frontend, implemented the PF module and reusable UI components using React and Context API to ensure consistent user experience.',
-    image: benefits,
-    tech: ['Python', 'Flask', 'SQLAlchemy', 'React', 'Context API', 'Flask-Migrate'],
-    github: '',
-    live: '',
-    featured: true,
-  },
-  {
-    id: '5',
     title: 'AI-Powered SAT Prep Platform',
     description:
-      'Developed a personalized SAT exam preparation platform with AI-driven features using React. Created admin tools for managing student reports and question feedback. Integrated Stripe for payments and implemented dynamic visualizations like donut and pie charts for progress tracking. Used AWS Amplify and Cognito for secure authentication, and customized Amplify components to match branding. Leveraged Redux Toolkit for optimized state and API data management.',
+      'Developed a personalized SAT exam preparation platform with AI-driven features using React. Created intuitive admin tools for managing student reports and question feedback. Integrated Stripe for payments and implemented dynamic visualizations like donut and pie charts for progress tracking. Used AWS Amplify and Cognito for secure authentication, and customized Amplify components to match branding. Leveraged Redux Toolkit for optimized state and API data management.',
     image: exam,
     tech: [
       'React',
@@ -131,12 +112,34 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    id: '6',
-    title: 'SAT Platform Backend & API Services',
+    id: '4',
+    title: 'StaffX - Enterprise Staffing Management Platform',
     description:
-      'Designed and developed robust backend services using Django to support an AI-powered SAT preparation platform. Built secure, scalable RESTful APIs for student assessments, reports, feedback mechanisms, and user roles. Implemented dynamic filtering and aggregation logic for performance insights. Ensured seamless integration with frontend via clean API contracts and maintained modular code structure for reusability and scalability.',
-    image: sat,
-    tech: ['Django', 'DRF', 'PostgreSQL', 'AWS', 'Docker', 'GitHub Actions'],
+      'Built a comprehensive enterprise-grade staffing and recruitment management platform using React and TypeScript. Implemented role-based access control for Admin, Sales Manager, Account Manager, and Recruiter roles. Developed modules for client, vendor, job, and candidate management with advanced filtering. Created a document management system supporting PDF, DOCX, Excel with in-browser previews and drag-and-drop uploads. Leveraged Redux Toolkit for state management, React Hook Form with Yup for form validation, and Tailwind CSS for responsive, mobile-first design. Ensured optimized performance, accessibility, and secure file handling.',
+    image: tracker,
+    tech: [
+      'React',
+      'TypeScript',
+      'Redux Toolkit',
+      'Tailwind CSS',
+      'React Hook Form',
+      'Yup',
+      'PDF.js',
+      'Mammoth.js',
+      'Axios',
+      'Vite'
+    ],
+    github: '',
+    live: '',
+    featured: true
+  },
+  {
+    id: '5',
+    title: 'Benefits Portal Frontend',
+    description:
+      'Developed the frontend of an employee benefits platform using React and Context API. Implemented the PF module and reusable UI components to ensure consistent user experience. Built responsive forms with validation, interactive dashboards, and seamless data visualization. Focused on creating intuitive user flows and accessible interfaces for complex benefit management workflows.',
+    image: benefits,
+    tech: ['React', 'Context API', 'Material UI', 'Responsive Design', 'Form Validation'],
     github: '',
     live: '',
     featured: true,
@@ -146,37 +149,37 @@ export const projects: Project[] = [
 export const experiences: Experience[] = [
   {
     id: '1',
-    role: 'Software Engineer',
+    role: 'Frontend Developer',
     company: 'Cognine Technologies',
     period: '2023 - Present',
     description:
-      'Full-stack engineer delivering scalable web applications and client-focused solutions, actively contributing to cross-functional collaboration and proof-of-concept initiatives.',
+      'Frontend engineer specializing in React applications and user interface development, actively contributing to design systems and frontend architecture initiatives.',
     achievements: [
-      'Recognized with "Star of the Quarter" award for delivering consistent high-quality work and innovation.',
-      'Awarded 1st place in organization-wide hackathon for leading the design and development of a full-stack AI-based application.',
-      'Built robust, reusable frontend components and optimized user interfaces across multiple business domains.',
-      'Collaborated with designers and backend teams to ensure seamless integration and consistent user experience.',
-      'Wrote clean, maintainable code following industry best practices to ensure long-term scalability and readability.',
-      'Proactively explored new frameworks and tools like LangChain, Electron, and AWS Amplify to support internal innovation.',
-      'Documented architecture, components, and API workflows to improve onboarding and project continuity.',
-      'Contributed to both frontend and backend efforts using React, Django, FastAPI, Spring Boot, and SQL technologies.'
+      'Recognized with "Star of the Quarter" award for delivering exceptional frontend solutions and innovative UI implementations.',
+      'Awarded 1st place in organization-wide hackathon for leading the design and development of an AI-powered frontend application with advanced animations.',
+      'Built robust, reusable React component libraries and optimized user interfaces across multiple business domains.',
+      'Collaborated with designers and UX teams to ensure pixel-perfect implementation and consistent user experience.',
+      'Wrote clean, maintainable frontend code following industry best practices to ensure long-term scalability and performance.',
+      'Proactively explored new frontend frameworks and tools like Framer Motion, Next.js, and modern CSS techniques to enhance user experiences.',
+      'Documented component architecture, design patterns, and frontend workflows to improve team onboarding and project continuity.',
+      'Specialized in React, TypeScript, Redux, and modern frontend technologies to deliver high-quality user interfaces.'
     ],
   },
   {
     id: '2',
-    role: 'Associate Software Engineer',
+    role: 'Associate Frontend Developer',
     company: 'Cognine Technologies',
     period: '2022 - 2023',
     description:
-      'Focused on full-stack development and technical growth while supporting key projects with hands-on contributions across the stack.',
+      'Focused on frontend development and UI/UX growth while supporting key projects with hands-on contributions to user interface development.',
     achievements: [
-      'Received "Team Player Award" for active collaboration, peer support, and knowledge sharing.',
-      'Worked closely with senior developers to gather and clarify requirements, ensuring aligned technical delivery.',
-      'Implemented backend logic and built frontend features using frameworks like Flask, Django, and React.',
-      'Improved application reliability by identifying and resolving bugs through efficient debugging practices.',
-      'Delivered clean, well-structured code aligned with internal coding standards and documentation guidelines.',
-      'Created internal documentation and user guides for several modules to support user onboarding and training.',
-      'Adapted quickly to evolving technologies and applied learning to improve performance and delivery quality.'
+      'Received "Team Player Award" for active collaboration, peer support, and knowledge sharing in frontend development.',
+      'Worked closely with senior developers and designers to gather and clarify UI/UX requirements, ensuring aligned frontend delivery.',
+      'Implemented responsive frontend features and built interactive user interfaces using React, Material UI, and modern CSS.',
+      'Improved application user experience by identifying and resolving frontend bugs and performance issues.',
+      'Delivered clean, well-structured frontend code aligned with internal coding standards and design system guidelines.',
+      'Created internal documentation and user guides for frontend components to support team onboarding and training.',
+      'Adapted quickly to evolving frontend technologies and applied learning to improve UI performance and user experience quality.'
     ],
   },
 ]
@@ -184,29 +187,29 @@ export const experiences: Experience[] = [
 export const pocs = [
   {
     id: 'poc1',
-    title: 'SmartMail - AI Email Automation',
-    description: 'Developed a full-stack enterprise-grade prototype using FastAPI and React during an internal hackathon. Integrated domain-aware RAG architecture to auto-process and reply to emails with high accuracy, reducing manual workload across departments.',
-    tech: ['FastAPI', 'React', 'LangChain', 'GRoq', 'Tailwind', 'PostgreSQL'],
+    title: 'SmartMail - AI Email Automation UI',
+    description: 'Developed a React-based frontend prototype for an AI email automation system during an internal hackathon. Built an intuitive dashboard with real-time email processing visualization, interactive chat interface, and responsive design. Integrated smooth animations and modern UI components to showcase AI capabilities.',
+    tech: ['React', 'Tailwind CSS', 'Framer Motion', 'Chart.js', 'Responsive Design'],
   },
   {
     id: 'poc2',
     title: 'Athena Health Integration UI Demo',
     description:
-      'A React-based prototype built for a prospect demo to showcase real-time interaction with Athena Health APIs. The app features dynamic UI loaders and polished workflows to fetch, display, and sync healthcare data with our backend. Regular sync mechanisms were designed to keep both Athena and local databases updated.',
-    tech: ['React', 'Material UI', 'Athena API', 'Axios', 'Flask'],
+      'A React-based prototype built for a prospect demo to showcase real-time interaction with Athena Health APIs. The app features dynamic UI loaders, polished workflows, and smooth data visualization to fetch, display, and sync healthcare data. Focused on creating an intuitive user experience with responsive design.',
+    tech: ['React', 'Material UI', 'Axios', 'Responsive Design', 'Data Visualization'],
   },
   {
     id: 'poc3',
     title: 'Healthcare Platform UI/UX Prototype',
     description:
-      'Collaboratively designed an end-to-end UI/UX prototype using Axure for a healthcare client. The interactive prototype covered complete feature flows based on the requirements document, including patient onboarding, appointment scheduling, and health record access.',
-    tech: ['Axure RP', 'Healthcare UX', 'Prototyping', 'User Flow Mapping'],
+      'Collaboratively designed an end-to-end UI/UX prototype using Axure for a healthcare client. The interactive prototype covered complete feature flows including patient onboarding, appointment scheduling, and health record access. Focused on user experience design and interface prototyping.',
+    tech: ['Axure RP', 'Healthcare UX', 'Prototyping', 'User Flow Mapping', 'UI Design'],
   },
   {
     id: 'poc4',
-    title: 'Train Schedule App (Clone)',
+    title: 'Train Schedule App Frontend',
     description:
-      'A learning-focused POC to replicate core features of the “Where is My Train” app, including train schedules, station search, and user authentication. Built backend APIs with Express.js and MongoDB, and a cross-platform mobile interface using React Native.',
-    tech: ['Express.js', 'MongoDB', 'React Native', 'JWT Auth'],
+      'A learning-focused POC to replicate core features of the "Where is My Train" app frontend. Built a cross-platform mobile interface using React Native with train schedules, station search, and user authentication flows. Focused on creating smooth animations and intuitive navigation.',
+    tech: ['React Native', 'Navigation', 'Responsive Design', 'Mobile UI', 'Animations'],
   }
 ];

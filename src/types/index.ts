@@ -1,7 +1,7 @@
 export interface Skill {
   name: string;
   level: number;
-  category: 'Languages' | 'Frontend Frameworks' | 'Backend Frameworks' | 'Databases' | 'CI/CD & Cloud' | 'DevOps/Tools';
+  category: 'Languages' | 'Frontend Frameworks' | 'Styling & Design' | 'Testing & Tools' | 'Deployment & Cloud' | 'Development Tools';
 }
 
 export interface Project {

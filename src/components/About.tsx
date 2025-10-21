@@ -27,33 +27,33 @@ const About: React.FC = () => {
   const features = [
     {
       icon: Code2,
-      title: 'Clean Architecture',
-      description: 'Building robust frontend and backend systems with maintainable, scalable, and modular code.'
+      title: 'Component Architecture',
+      description: 'Building reusable, scalable React components with clean code patterns and modern development practices.'
     },
     {
       icon: Palette,
-      title: 'User-Centered Design',
-      description: 'Crafting intuitive, responsive UIs with attention to detail and accessibility in mind.'
+      title: 'UI/UX Design',
+      description: 'Crafting pixel-perfect, responsive interfaces with attention to accessibility, user experience, and modern design principles.'
     },
     {
       icon: Rocket,
-      title: 'Performance & Optimization',
-      description: 'Improving frontend speed and backend efficiency with profiling, caching, and load balancing techniques.'
+      title: 'Performance Optimization',
+      description: 'Optimizing frontend performance with code splitting, lazy loading, bundle optimization, and smooth 60fps animations.'
     },
     {
       icon: Users,
       title: 'Team Collaboration',
-      description: 'Thriving in cross-functional teams with strong communication, peer code reviews, and agile practices.'
+      description: 'Thriving in cross-functional teams with strong communication, design system collaboration, and agile frontend practices.'
     },
     {
       icon: ServerCog,
-      title: 'Backend Expertise',
-      description: 'Experience in REST APIs and microservices using Spring Boot, Django, FastAPI, Flask, and Express.js.'
+      title: 'State Management',
+      description: 'Expert in Redux, Context API, and modern state management solutions for complex frontend applications.'
     },
     {
       icon: UploadCloud,
-      title: 'CI/CD & Deployment',
-      description: 'Deploying scalable applications using Docker, GitHub Actions, Vercel, AWS, and infrastructure-as-code.'
+      title: 'Frontend Deployment',
+      description: 'Deploying optimized frontend applications using Vercel, Netlify, and modern CI/CD pipelines for seamless delivery.'
     }
   ];
 
@@ -72,8 +72,8 @@ const About: React.FC = () => {
               About <span className="text-primary-500">Me</span>
             </h2>
             <p className="text-xl text-gray-800 dark:text-gray-300 max-w-3xl mx-auto">
-              I'm a passionate full-stack developer with 3+ years of experience creating
-              digital solutions that make a difference.
+              I'm a passionate frontend developer with 3+ years of experience creating
+              beautiful, responsive user interfaces that deliver exceptional user experiences.
             </p>
           </motion.div>
 
@@ -95,16 +95,16 @@ const About: React.FC = () => {
                 My Journey
               </h3>
               <p className="text-gray-800 dark:text-gray-300 leading-relaxed">
-                I began my journey in tech with a Computer Science degree, where I developed a deep interest in how software powers the world around us. That curiosity soon evolved into a passion for building real-world applications that solve meaningful problems.
+                I began my journey in tech with a Computer Science degree, where I developed a deep fascination with how user interfaces can make or break digital experiences. That curiosity soon evolved into a passion for creating beautiful, intuitive frontend solutions that users love.
               </p>
               <p className="text-gray-800 dark:text-gray-300 leading-relaxed">
-                While I started with frontend technologies like React and modern JavaScript frameworks, my path naturally expanded into backend development. Over the years, I've built scalable systems using <strong>Spring Boot</strong>, <strong>Flask</strong>, <strong>Django</strong>, <strong>FastAPI</strong>, and <strong>Express.js</strong>, working across both <strong>Java</strong> and <strong>Python</strong> ecosystems.
+                My expertise centers around modern frontend technologies like <strong>React</strong>, <strong>TypeScript</strong>, and <strong>Next.js</strong>, with a strong focus on responsive design, performance optimization, and accessibility. I specialize in building component libraries, implementing smooth animations with <strong>Framer Motion</strong>, and creating pixel-perfect user interfaces using <strong>Tailwind CSS</strong> and <strong>Material UI</strong>.
               </p>
               <p className="text-gray-800 dark:text-gray-300 leading-relaxed">
-                This full-stack proficiency allows me to bridge the gap between beautifully designed user interfaces and robust backend logic — ensuring that products are not only functional but also performant and maintainable.
+                This frontend specialization allows me to focus on what I do best — crafting exceptional user experiences that are not only visually stunning but also performant, accessible, and maintainable across all devices and browsers.
               </p>
               <p className="text-gray-800 dark:text-gray-300 leading-relaxed">
-                Outside of coding, I love exploring emerging technologies, building POCs, mentoring fellow developers, and writing about practical development workflows. I'm always eager to learn, build, and contribute to the tech community.
+                Outside of coding, I love exploring new UI/UX trends, building interactive prototypes, mentoring fellow frontend developers, and writing about modern frontend development practices. I'm always eager to learn, build, and contribute to the frontend community.
               </p>
 
 

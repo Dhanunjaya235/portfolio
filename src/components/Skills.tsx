@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { Server, Database, Settings, Braces, CloudCog, LayoutDashboard } from 'lucide-react';
+import { Settings, Braces, CloudCog, LayoutDashboard, Palette, FlaskConical } from 'lucide-react';
 import { skills } from '../data/portfolio';
 import { Skill } from '../types';
 
@@ -17,19 +17,19 @@ const Skills: React.FC = () => {
   const categoryIcons = {
     'Languages': Braces,
     'Frontend Frameworks': LayoutDashboard,
-    'Backend Frameworks': Server,
-    'Databases': Database,
-    'CI/CD & Cloud': CloudCog,
-    'DevOps/Tools': Settings,
+    'Styling & Design': Palette,
+    'Testing & Tools': FlaskConical,
+    'Deployment & Cloud': CloudCog,
+    'Development Tools': Settings,
   };
 
   const categoryColors = {
     'Languages': 'from-sky-500 to-blue-600',
     'Frontend Frameworks': 'from-pink-500 to-rose-500',
-    'Backend Frameworks': 'from-emerald-500 to-green-500',
-    'Databases': 'from-purple-500 to-violet-500',
-    'CI/CD & Cloud': 'from-yellow-500 to-amber-500',
-    'DevOps/Tools': 'from-orange-500 to-red-500',
+    'Styling & Design': 'from-purple-500 to-fuchsia-500',
+    'Testing & Tools': 'from-orange-500 to-red-500',
+    'Deployment & Cloud': 'from-yellow-500 to-amber-500',
+    'Development Tools': 'from-emerald-500 to-green-500',
   };
 
 
