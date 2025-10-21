@@ -136,9 +136,9 @@ const Skills: React.FC = () => {
             </h3>
             <div className="flex flex-wrap justify-center gap-3">
               {[
-                'Responsive Design', 'RESTful APIs', 'Testing (Jest, Selenium)',
-                'Performance Optimization', 'SEO', 'Accessibility', 'Agile Methodology',
-                'Code Review', 'Mentoring', 'Technical Writing', 'UI/UX Principles'
+                'API Design (REST, OpenAPI)', 'Authentication & RBAC', 'Caching (Redis)',
+                'Observability (Logs, Metrics, Traces)', 'Testing (pytest, Jest)', 'Resilience (Retries, DLQ)',
+                'Database Tuning & Indexing', 'Async Workers (Celery/RQ)', 'Secure Config & Secrets', 'Agile Methodology'
               ].map((skill) => (
                 <motion.span
                   key={skill}

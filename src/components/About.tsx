@@ -72,8 +72,8 @@ const About: React.FC = () => {
               About <span className="text-primary-500">Me</span>
             </h2>
             <p className="text-xl text-gray-800 dark:text-gray-300 max-w-3xl mx-auto">
-              I'm a passionate full-stack developer with 3+ years of experience creating
-              digital solutions that make a difference.
+              Backend-focused software engineer with 3+ years building reliable APIs, data pipelines,
+              and services that scale.
             </p>
           </motion.div>
 
@@ -92,13 +92,15 @@ const About: React.FC = () => {
                 className="absolute -left-4 top-0 w-24 h-24 bg-electric-200/50 dark:bg-electric-900/20 rounded-full blur-xl opacity-70"
               />
               <h3 className="text-2xl font-semibold text-gray-900 dark:text-white mb-4">
-                My Journey
+                Backend Journey
               </h3>
               <p className="text-gray-800 dark:text-gray-300 leading-relaxed">
                 I began my journey in tech with a Computer Science degree, where I developed a deep interest in how software powers the world around us. That curiosity soon evolved into a passion for building real-world applications that solve meaningful problems.
               </p>
               <p className="text-gray-800 dark:text-gray-300 leading-relaxed">
-                While I started with frontend technologies like React and modern JavaScript frameworks, my path naturally expanded into backend development. Over the years, I've built scalable systems using <strong>Spring Boot</strong>, <strong>Flask</strong>, <strong>Django</strong>, <strong>FastAPI</strong>, and <strong>Express.js</strong>, working across both <strong>Java</strong> and <strong>Python</strong> ecosystems.
+                I specialize in building scalable services using <strong>Spring Boot</strong>, <strong>Django/DRF</strong>,
+                <strong>FastAPI</strong>, and <strong>Flask</strong> across <strong>Java</strong> and <strong>Python</strong> ecosystems.
+                I focus on clear API contracts, data modeling, observability, and security.
               </p>
               <p className="text-gray-800 dark:text-gray-300 leading-relaxed">
                 This full-stack proficiency allows me to bridge the gap between beautifully designed user interfaces and robust backend logic — ensuring that products are not only functional but also performant and maintainable.
@@ -109,7 +111,7 @@ const About: React.FC = () => {
 
 
               <div className="flex flex-wrap gap-3 mt-6">
-                {['Problem Solving', 'Team Leadership', 'Agile Development', 'Code Review'].map((skill) => (
+                {['Systems Design', 'API First', 'Observability', 'Performance Tuning'].map((skill) => (
                   <motion.span
                     key={skill}
                     whileHover={{

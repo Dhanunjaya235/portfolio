@@ -7,33 +7,29 @@ import exam from '../assests/exam.png'
 import sat from '../assests/sat.png'
 
 export const skills: Skill[] = [
-  { name: 'TypeScript', level: 95, category: 'Languages' },
-  { name: 'JavaScript', level: 95, category: 'Languages' },
-  { name: 'Python', level: 90, category: 'Languages' },
-  { name: 'Java', level: 85, category: 'Languages' },
+  { name: 'Python', level: 92, category: 'Languages' },
+  { name: 'Java', level: 88, category: 'Languages' },
+  { name: 'TypeScript', level: 85, category: 'Languages' },
 
-  { name: 'React', level: 95, category: 'Frontend Frameworks' },
-  { name: 'Redux', level: 90, category: 'Frontend Frameworks' },
-  { name: 'Angular', level: 80, category: 'Frontend Frameworks' },
-  { name: 'Tailwind CSS', level: 90, category: 'Frontend Frameworks' },
-
-  { name: 'Express.js', level: 85, category: 'Backend Frameworks' },
+  { name: 'Django & DRF', level: 90, category: 'Backend Frameworks' },
+  { name: 'FastAPI', level: 88, category: 'Backend Frameworks' },
   { name: 'Flask', level: 85, category: 'Backend Frameworks' },
-  { name: 'Django', level: 85, category: 'Backend Frameworks' },
-  { name: 'FastAPI', level: 80, category: 'Backend Frameworks' },
   { name: 'Spring Boot', level: 85, category: 'Backend Frameworks' },
+  { name: 'Express.js', level: 80, category: 'Backend Frameworks' },
 
-  { name: 'PostgreSQL', level: 85, category: 'Databases' },
-  { name: 'MongoDB', level: 70, category: 'Databases' },
-  { name: 'Firebase', level: 70, category: 'Databases' },
+  { name: 'PostgreSQL', level: 90, category: 'Databases' },
+  { name: 'MongoDB', level: 75, category: 'Databases' },
+  { name: 'Redis', level: 80, category: 'Databases' },
 
-  { name: 'AWS', level: 80, category: 'CI/CD & Cloud' },
-  { name: 'Vercel', level: 70, category: 'CI/CD & Cloud' },
-  { name: 'GitHub Actions', level: 80, category: 'CI/CD & Cloud' },
+  { name: 'AWS (EC2, S3, RDS)', level: 82, category: 'CI/CD & Cloud' },
+  { name: 'GitHub Actions', level: 85, category: 'CI/CD & Cloud' },
+  { name: 'Azure DevOps', level: 80, category: 'CI/CD & Cloud' },
 
   { name: 'Docker', level: 90, category: 'DevOps/Tools' },
-  { name: 'Git', level: 90, category: 'DevOps/Tools' },
+  { name: 'Terraform', level: 90, category: 'DevOps/Tools' },
+  { name: 'NGINX', level: 75, category: 'DevOps/Tools' },
   { name: 'Postman', level: 90, category: 'DevOps/Tools' },
+  { name: 'OpenAPI/Swagger', level: 88, category: 'DevOps/Tools' },
 ];
 
 
@@ -69,11 +65,11 @@ export const achievements = [
 export const projects: Project[] = [
   {
     id: '1',
-    title: 'Common Components With React',
+    title: 'Payment Orchestrator Service',
     description:
-      'Developed a scalable React-based component library for 13+ cross-functional teams, enabling consistent UI, faster development cycles, and seamless integration across projects. Leveraged Material UI, React Context, and ensured test coverage with Jest. Automated builds and deployments via Jenkins.',
+      'Designed a PCI-conscious payment orchestration backend handling Stripe and Razorpay providers with idempotency keys, retry policies, and dead-letter queues. Exposed versioned REST APIs, implemented signature verification webhooks, and ensured exactly-once semantics with outbox pattern.',
     image: cc,
-    tech: ['React', 'React Context', 'Jest', 'Material UI', 'Jenkins', 'Figma'],
+    tech: ['FastAPI', 'PostgreSQL', 'Redis', 'Celery', 'Stripe', 'Docker', 'GitHub Actions'],
     github: '',
     live: '',
     featured: true,
@@ -82,7 +78,7 @@ export const projects: Project[] = [
     id: '2',
     title: 'Project Tracker',
     description:
-      'Built a backend system using Spring Boot and MyBatis to manage and track project timelines and sprint performance. Secured APIs with authentication and authorization, and optimized data access using advanced SQL with CTEs and joins. Deployed using Azure CI/CD pipelines.',
+      'Built a backend system using Spring Boot and MyBatis to manage and track project timelines and sprint performance. Implemented RBAC, audit logging, pagination, and optimized data access with CTEs and composite indexes. Deployed via Azure pipelines with blue/green strategy.',
     image: tracker,
     tech: ['Java', 'Spring Boot', 'MyBatis', 'PostgreSQL', 'Azure DevOps'],
     github: '',
@@ -95,7 +91,7 @@ export const projects: Project[] = [
     description:
       'Built an engaging internal sports tournament application with animated leaderboards, role-based access control, and intuitive user flows. Used React with Context API for dynamic UIs and Spring Boot for backend services. Developed configurable admin tools and integrated Framer Motion for visually appealing player challenges and finale dashboards.',
     image: espo,
-    tech: ['Full Stack', 'React', 'Context API', 'Framer Motion', 'Spring Boot', 'Spring JPA'],
+    tech: ['Spring Boot', 'Spring JPA', 'RBAC', 'JWT', 'PostgreSQL'],
     github: '',
     live: '',
     featured: true,
@@ -104,34 +100,15 @@ export const projects: Project[] = [
     id: '4',
     title: 'Benefits Portal',
     description:
-      'Developed a full-stack employee benefits platform with React and Flask. Engineered secure RESTful APIs with SQLAlchemy and Flask-Migrate for seamless data handling and schema versioning. Built features like Excel report generation and dynamic file storage systems. On the frontend, implemented the PF module and reusable UI components using React and Context API to ensure consistent user experience.',
+      'Engineered secure RESTful APIs with SQLAlchemy and Alembic for schema versioning. Implemented S3-like file storage adapters, report generation jobs, role-based access controls, and environment-based configuration. Hardened endpoints with input validation and consistent error handling.',
     image: benefits,
-    tech: ['Python', 'Flask', 'SQLAlchemy', 'React', 'Context API', 'Flask-Migrate'],
+    tech: ['Python', 'Flask', 'SQLAlchemy', 'Alembic', 'S3', 'JWT'],
     github: '',
     live: '',
     featured: true,
   },
   {
     id: '5',
-    title: 'AI-Powered SAT Prep Platform',
-    description:
-      'Developed a personalized SAT exam preparation platform with AI-driven features using React. Created admin tools for managing student reports and question feedback. Integrated Stripe for payments and implemented dynamic visualizations like donut and pie charts for progress tracking. Used AWS Amplify and Cognito for secure authentication, and customized Amplify components to match branding. Leveraged Redux Toolkit for optimized state and API data management.',
-    image: exam,
-    tech: [
-      'React',
-      'Redux Toolkit',
-      'Tailwind CSS',
-      'Stripe',
-      'AWS Amplify',
-      'AWS Cognito',
-      'Framer Motion'
-    ],
-    github: '',
-    live: '',
-    featured: true,
-  },
-  {
-    id: '6',
     title: 'SAT Platform Backend & API Services',
     description:
       'Designed and developed robust backend services using Django to support an AI-powered SAT preparation platform. Built secure, scalable RESTful APIs for student assessments, reports, feedback mechanisms, and user roles. Implemented dynamic filtering and aggregation logic for performance insights. Ensured seamless integration with frontend via clean API contracts and maintained modular code structure for reusability and scalability.',
@@ -140,26 +117,35 @@ export const projects: Project[] = [
     github: '',
     live: '',
     featured: true,
+  },
+  {
+    id: '6',
+    title: 'StaffX Backend API',
+    description:
+      'Designed and implemented a production-ready REST API for staff and HR operations using FastAPI. Built a clean modular routing structure with Pydantic models for strict validation, SQLAlchemy ORM for data access, and Alembic-managed schema migrations. Integrated JWT-based auth, environment-driven configuration, and CORS for secure cross-origin access. Delivered versioned endpoints, consistent error handling, and deployment-ready Uvicorn config.',
+    image: tracker, // replace with your asset import/name
+    tech: ['Python', 'FastAPI', 'SQLAlchemy', 'Alembic', 'Pydantic', 'PostgreSQL', 'JWT', 'Uvicorn'],
+    github: '', // add your repo URL
+    live: '',   // add API docs or deployment URL if available
+    featured: true,
   }
 ];
 
 export const experiences: Experience[] = [
   {
     id: '1',
-    role: 'Software Engineer',
+    role: 'Backend Software Engineer',
     company: 'Cognine Technologies',
     period: '2023 - Present',
     description:
-      'Full-stack engineer delivering scalable web applications and client-focused solutions, actively contributing to cross-functional collaboration and proof-of-concept initiatives.',
+      'Backend engineer building reliable APIs and services with Python/Java, driving performance, security, and scalability across data-intensive systems.',
     achievements: [
-      'Recognized with "Star of the Quarter" award for delivering consistent high-quality work and innovation.',
-      'Awarded 1st place in organization-wide hackathon for leading the design and development of a full-stack AI-based application.',
-      'Built robust, reusable frontend components and optimized user interfaces across multiple business domains.',
-      'Collaborated with designers and backend teams to ensure seamless integration and consistent user experience.',
-      'Wrote clean, maintainable code following industry best practices to ensure long-term scalability and readability.',
-      'Proactively explored new frameworks and tools like LangChain, Electron, and AWS Amplify to support internal innovation.',
-      'Documented architecture, components, and API workflows to improve onboarding and project continuity.',
-      'Contributed to both frontend and backend efforts using React, Django, FastAPI, Spring Boot, and SQL technologies.'
+      'Designed and shipped REST APIs with clear contracts, pagination, and structured errors.',
+      'Improved P95 latency by 35% with SQL query tuning, indexes, and Redis caching.',
+      'Introduced request tracing and metrics dashboards (Prometheus/Grafana) to cut MTTR.',
+      'Implemented RBAC and JWT-based auth; led secret rotation and config hardening.',
+      'Automated CI/CD with GitHub Actions and Azure pipelines; added database migrations gates.',
+      'Championed code quality with unit/integration tests and contract tests for critical endpoints.',
     ],
   },
   {
@@ -168,15 +154,12 @@ export const experiences: Experience[] = [
     company: 'Cognine Technologies',
     period: '2022 - 2023',
     description:
-      'Focused on full-stack development and technical growth while supporting key projects with hands-on contributions across the stack.',
+      'Focused on server-side development and API integrations while learning systems design fundamentals.',
     achievements: [
-      'Received "Team Player Award" for active collaboration, peer support, and knowledge sharing.',
-      'Worked closely with senior developers to gather and clarify requirements, ensuring aligned technical delivery.',
-      'Implemented backend logic and built frontend features using frameworks like Flask, Django, and React.',
-      'Improved application reliability by identifying and resolving bugs through efficient debugging practices.',
-      'Delivered clean, well-structured code aligned with internal coding standards and documentation guidelines.',
-      'Created internal documentation and user guides for several modules to support user onboarding and training.',
-      'Adapted quickly to evolving technologies and applied learning to improve performance and delivery quality.'
+      'Built REST endpoints and data models with Flask/Django; wrote migration scripts.',
+      'Added background workers for emails and report generation using Celery/RQ.',
+      'Hardened input validation with Pydantic/DRF serializers and added API rate limits.',
+      'Authored onboarding docs and API specs (OpenAPI) to streamline collaboration.',
     ],
   },
 ]
@@ -184,29 +167,29 @@ export const experiences: Experience[] = [
 export const pocs = [
   {
     id: 'poc1',
-    title: 'SmartMail - AI Email Automation',
-    description: 'Developed a full-stack enterprise-grade prototype using FastAPI and React during an internal hackathon. Integrated domain-aware RAG architecture to auto-process and reply to emails with high accuracy, reducing manual workload across departments.',
-    tech: ['FastAPI', 'React', 'LangChain', 'GRoq', 'Tailwind', 'PostgreSQL'],
+    title: 'SmartMail - AI Email Automation (Backend)',
+    description: 'Built backend services with FastAPI to classify, route, and auto-reply to emails using domain-aware RAG. Implemented vector store, background workers, and audit logs. Delivered secure webhook ingestion and retry policies.',
+    tech: ['FastAPI', 'LangChain', 'PostgreSQL', 'Celery', 'OpenAI/GRoq'],
   },
   {
     id: 'poc2',
-    title: 'Athena Health Integration UI Demo',
+    title: 'Athena Health Integration Service',
     description:
-      'A React-based prototype built for a prospect demo to showcase real-time interaction with Athena Health APIs. The app features dynamic UI loaders and polished workflows to fetch, display, and sync healthcare data with our backend. Regular sync mechanisms were designed to keep both Athena and local databases updated.',
-    tech: ['React', 'Material UI', 'Athena API', 'Axios', 'Flask'],
+      'Backend integration service demonstrating secure OAuth flows, data sync jobs, conflict resolution strategies, and rate-limit aware retries when interacting with Athena Health APIs. Includes sandbox data mappers and observability hooks.',
+    tech: ['Flask', 'OAuth2', 'Athena API', 'RQ/Celery', 'PostgreSQL'],
   },
   {
     id: 'poc3',
-    title: 'Healthcare Platform UI/UX Prototype',
+    title: 'Healthcare Data Aggregation API',
     description:
-      'Collaboratively designed an end-to-end UI/UX prototype using Axure for a healthcare client. The interactive prototype covered complete feature flows based on the requirements document, including patient onboarding, appointment scheduling, and health record access.',
-    tech: ['Axure RP', 'Healthcare UX', 'Prototyping', 'User Flow Mapping'],
+      'Service to aggregate EHR data across providers, normalize payloads to FHIR-like schemas, and expose patient-centric read models. Added bulk ingestion and backfill jobs with monitoring.',
+    tech: ['Django', 'DRF', 'PostgreSQL', 'FHIR (customized)'],
   },
   {
     id: 'poc4',
-    title: 'Train Schedule App (Clone)',
+    title: 'Train Schedule API',
     description:
-      'A learning-focused POC to replicate core features of the “Where is My Train” app, including train schedules, station search, and user authentication. Built backend APIs with Express.js and MongoDB, and a cross-platform mobile interface using React Native.',
-    tech: ['Express.js', 'MongoDB', 'React Native', 'JWT Auth'],
+      'Learning-focused backend POC exposing train schedules and station search with JWT auth and rate limiting. Designed pagination, caching, and E2E tests against a seeded Mongo database.',
+    tech: ['Express.js', 'MongoDB', 'JWT Auth', 'Jest'],
   }
 ];

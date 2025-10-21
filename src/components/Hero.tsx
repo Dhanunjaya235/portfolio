@@ -92,15 +92,15 @@ const Hero: React.FC = () => {
             variants={itemVariants}
             className="text-xl md:text-2xl text-gray-800 dark:text-gray-300 mb-2"
           >
-            Full Stack Developer
+            Backend Software Engineer
           </motion.p>
 
           <motion.p
             variants={itemVariants}
             className="text-lg text-gray-700 dark:text-gray-400 mb-8 max-w-2xl mx-auto"
           >
-            Crafting exceptional digital experiences with modern technologies.
-            Passionate about clean code, beautiful design, and innovative solutions.
+            I design and build reliable APIs and services with Python/Java, strong data models,
+            and scalable architectures. Security, performance, and clean interfaces are my priorities.
           </motion.p>
 
           <motion.div
